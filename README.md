@@ -2,6 +2,8 @@
 
 **Live gallery:** https://gmedranotorres.github.io/landing-page-prototypes/
 
+![The gallery: each knotted cord opens one of the 25 versions](docs/images/gallery.png)
+
 Twenty-five versions of my personal landing page, each testing a different idea, from a research preprint and a ship's log to a BI report and a bilingual edition. The gallery shows how they narrowed down to one final page, [v25](https://gmedranotorres.github.io/landing-page-prototypes/v25.html).
 
 Built for Design, Build, Ship (MPCS 51238) at the University of Chicago, autumn 2026.
